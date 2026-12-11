@@ -4155,6 +4155,62 @@
           { en: 'live near the station', zh: '住在車站附近' },
           { en: 'hesitate before speaking English', zh: '說英文前猶豫不決' }
         ]
+      },
+      {
+        category: '多益高頻承諾/行動 (17次)',
+        base: "I'll",
+        baseZh: '我會（立刻行動／安排）...',
+        slots: [
+          { en: 'stop by the branch this evening', zh: '今晚順道去分公司一趟' },
+          { en: 'speak to him about this now', zh: '現在就跟他談這件事' },
+          { en: 'send you an email today', zh: '今天寄電子郵件給你' },
+          { en: 'call the IT department right away', zh: '立刻打電話給資訊部門' },
+          { en: 'check her schedule for you', zh: '幫你確認她的行程表' }
+        ]
+      },
+      {
+        category: '多益高頻共同行動 (6次)',
+        base: "Let's",
+        baseZh: '我們一起...吧！',
+        slots: [
+          { en: 'meet in the lobby at 6:15', zh: '6:15 在大廳碰面' },
+          { en: 'get together with her then', zh: '那時候跟她一起碰面' },
+          { en: 'have an early breakfast together', zh: '一起吃頓早點' },
+          { en: 'get started right now', zh: '現在就開始吧' }
+        ]
+      },
+      {
+        category: '多益高頻需求/待辦 (4次)',
+        base: 'We need to',
+        baseZh: '我們需要...',
+        slots: [
+          { en: 'have it fixed as soon as possible', zh: '盡快把它修好' },
+          { en: 'brainstorm business ideas beforehand', zh: '事前先腦力激盪商業點子' },
+          { en: 'request an employee parking permit', zh: '申請員工停車許可證' },
+          { en: 'reorganize that section of the store', zh: '重新整理店裡的那個區域' }
+        ]
+      },
+      {
+        category: '多益高頻現況/替代 (4次)',
+        base: "There's",
+        baseZh: '那裡有／還有...',
+        slots: [
+          { en: 'a building directory on that wall', zh: '那面牆上有大樓指南' },
+          { en: 'another route that takes less than 30 minutes', zh: '另一條不到 30 分鐘的路線' },
+          { en: 'a waiting list for parking permits', zh: '停車許可證有候補名單' },
+          { en: 'a sign on the refrigerator', zh: '冰箱上有張告示' }
+        ]
+      },
+      {
+        category: '多益高頻建議/提醒 (3次)',
+        base: 'You should',
+        baseZh: '你應該...',
+        slots: [
+          { en: 'contact the HR manager first', zh: '先聯絡人資經理' },
+          { en: 'visit the registration booth', zh: '前往登記攤位' },
+          { en: 'check if she needs our assistance', zh: '確認她是否需要我們協助' },
+          { en: 'sign up for the workshop early', zh: '提早報名工作坊' }
+        ]
       }
     ];
 
@@ -4213,6 +4269,51 @@
           { label: '變量二（變否定句：員工不應該停在前兩排）', ans: 'Staff are not supposed to park in the front rows.' },
           { label: '變量三（變疑問句：我們應該何時提交報告？）', ans: 'When are we supposed to submit the report?' }
         ]
+      },
+      {
+        baseEn: 'We need to have it fixed soon.',
+        baseZh: '我們需要盡快把它修好。',
+        tasks: [
+          { label: '變量一（換主詞與動作：我需要申請停車許可證）', ans: 'I need to request a parking permit.' },
+          { label: '變量二（變否定句：我們不需要延後截止日）', ans: "We don't need to extend the deadline." },
+          { label: '變量三（變疑問句：他需要聯絡人資經理嗎？）', ans: 'Does he need to contact the HR manager?' }
+        ]
+      },
+      {
+        baseEn: "I'll stop by the branch this evening.",
+        baseZh: '我今晚會順道去分公司一趟。',
+        tasks: [
+          { label: '變量一（換主詞與地點：我們明天會在大廳碰面）', ans: "We'll meet in the lobby tomorrow." },
+          { label: '變量二（變否定句：我今天不會走那條路）', ans: "I won't take that route today." },
+          { label: '變量三（變疑問句：你會幫我確認行程表嗎？）', ans: 'Will you check the schedule for me?' }
+        ]
+      },
+      {
+        baseEn: 'You should contact the HR manager.',
+        baseZh: '你應該聯絡人資經理。',
+        tasks: [
+          { label: '變量一（換主詞與動作：我們應該去登記攤位）', ans: 'We should visit the registration booth.' },
+          { label: '變量二（變否定句：你不應該把駕照留在家裡）', ans: "You shouldn't leave your driver's license at home." },
+          { label: '變量三（變疑問句：我們應該聘請樂團嗎？）', ans: 'Should we hire a band?' }
+        ]
+      },
+      {
+        baseEn: 'The meeting is scheduled for Wednesday.',
+        baseZh: '會議安排在星期三。',
+        tasks: [
+          { label: '變量一（換主詞與時間：這場講座安排在今晚七點）', ans: 'The lecture is scheduled for 7 p.m. tonight.' },
+          { label: '變量二（變否定句：董事會沒有安排在週三）', ans: 'The board meeting is not scheduled for Wednesday.' },
+          { label: '變量三（變疑問句：這項活動安排在何時舉行？）', ans: 'When is the event scheduled to take place?' }
+        ]
+      },
+      {
+        baseEn: "There's a waiting list for parking.",
+        baseZh: '停車位有候補名單。',
+        tasks: [
+          { label: '變量一（換主詞與地點：牆上有張大樓指南）', ans: "There's a building directory on the wall." },
+          { label: '變量二（變否定句：那裡沒有其他可用路線）', ans: "There isn't another route available." },
+          { label: '變量三（變疑問句：休息室裡有冰箱嗎？）', ans: 'Is there a refrigerator in the break room?' }
+        ]
       }
     ];
 
@@ -4236,6 +4337,36 @@
         zh: '花了我將近兩小時才把所有資料整理好並寄給客戶。',
         en: 'It took me nearly two hours to organize all the files and send them to the client.',
         tip: '套用母框 It took [人] [時間] to + V，流暢串起兩個動作。'
+      },
+      {
+        zh: '我們需要盡快把這台故障的冰箱修好，今晚會順道去確認進度。',
+        en: "We need to get the broken refrigerator fixed as soon as possible, and I'll stop by to check on it tonight.",
+        tip: "結合高頻骨架 We need to + V 與 I'll stop by，自然表達處理進度。"
+      },
+      {
+        zh: '因為那條路封閉了，我們應該走另一條花不到三十分鐘的路線。',
+        en: "Since that road is closed, we should take another route that takes less than thirty minutes.",
+        tip: '善用邏輯連詞 Since 與母框 we should + V，避免中式硬譯。'
+      },
+      {
+        zh: '她以前在另一家公司工作，但現在她負責協商新合約。',
+        en: 'She used to work at another company, but now she is in charge of negotiating the new contract.',
+        tip: '結合過去習慣 used to 與高頻片語 be in charge of（負責）。'
+      },
+      {
+        zh: '雖然這份報告的截止日延後了，我們還是需要今天完成草稿。',
+        en: 'Although the deadline for the report was pushed back, we still need to finish the draft today.',
+        tip: '使用 Although 引導讓步子句，搭配時間副詞 still 與 We need to。'
+      },
+      {
+        zh: '我很感激你今天下午幫我確認了那份報銷單與行程表。',
+        en: 'I really appreciate you checking the reimbursement form and the itinerary for me this afternoon.',
+        tip: '用 I really appreciate you doing... 比直接翻譯 I am very grateful 更自然地道。'
+      },
+      {
+        zh: '很難說這項新方案什麼時候會正式推出，但我們會持續追蹤。',
+        en: "There is no telling when the new plan will officially launch, but we'll keep tracking it.",
+        tip: "套用母框 There is no telling when...（很難說何時...）搭配 We'll + V。"
       }
     ];
 
